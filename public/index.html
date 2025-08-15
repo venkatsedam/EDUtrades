@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EDUtrade</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <!-- Logo -->
+    <div class="header-left">
+      <a href="index.html" class="logo"><h1>EDU<i>trade</i></h1></a>
+    </div>
+
+  
+    <nav class="header-center">
+      <ul>
+        <li><a href="#">About us</a></li>
+        <li><a href="#">Services</a></li>
+      </ul>
+    </nav>
+
+
+    <div class="header-right">
+      <div class="dropdown" id="profileDropdown" style="display:none;">
+        <button class="dropbtn">Profile ▼</button>
+        <div class="dropdown-content">
+          <a href="cart.html">Cart</a>
+          <a href="profile.html">Sell Project</a>
+          <a href="#" id="logoutBtn">Logout</a>
+        </div>
+      </div>
+      <a href="login.html"><button id="loginBtn">Login/Signup</button></a>
+    </div>
+  </header>
+
+  <main class="container my-5">
+    <div class="row" id="projectsContainer">
+      <p>No projects found.</p>
+    </div>
+  </main>
+
+  <script src="indexScript.js"></script>
+</body>
+</html>
